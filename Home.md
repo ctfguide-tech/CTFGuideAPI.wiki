@@ -2,8 +2,8 @@
 This Wiki will serve as the official documentation for CTFGuide's API. 
 
 Our API has three categories of endpoints:
-1. Challenge Endpoints 🌐
-2. User Endpoints ❌
+1.[Challenge Endpoints](https://github.com/ctfguide-tech/CTFGuideAPI/wiki/Challenge-Endpoints) 🌐
+2. [User Endpoints](https://github.com/ctfguide-tech/CTFGuideAPI/wiki/User-Endpoints) ❌
 3. Class Endpoints 🔒
 
 
